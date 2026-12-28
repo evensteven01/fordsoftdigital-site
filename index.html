@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fordsoft Digital LLC</title>
+<meta name="description" content="Fordsoft Digital LLC builds focused, privacy-respecting apps.">
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #faf9f6;
+    --bg-card: #ffffff;
+    --text: #1c1c1a;
+    --text-muted: #5c5a54;
+    --border: #e4e1d8;
+    --accent: #1f6f5c;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #15171a;
+      --bg-card: #1d2023;
+      --text: #ecebe6;
+      --text-muted: #a6a69d;
+      --border: #30332f;
+      --accent: #4fb89a;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.55;
+  }
+  .wrap { max-width: 680px; margin: 0 auto; padding: 56px 20px 80px; }
+  h1 { font-size: clamp(28px, 6vw, 36px); line-height: 1.15; margin: 0 0 14px; letter-spacing: -0.01em; }
+  .sub { font-size: 18px; color: var(--text-muted); margin: 0; max-width: 50ch; }
+  section { margin-top: 48px; }
+  h2 { font-size: 19px; margin: 0 0 14px; }
+  .card {
+    display: block;
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 20px 22px;
+    color: inherit;
+    text-decoration: none;
+  }
+  a.card:hover { border-color: var(--accent); }
+  .card-title { font-weight: 600; }
+  .card-status { font-size: 14px; color: var(--accent); font-weight: 600; }
+  .card p { margin: 6px 0 0; font-size: 15px; color: var(--text-muted); }
+  a { color: var(--accent); }
+  footer {
+    margin-top: 64px;
+    padding-top: 24px;
+    border-top: 1px solid var(--border);
+    font-size: 13px;
+    color: var(--text-muted);
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <h1>Fordsoft Digital</h1>
+  <p class="sub">We build focused, privacy-respecting apps.</p>
+
+  <section>
+    <h2>Apps</h2>
+    <a class="card" href="/budget/">
+      <div class="card-title">Pay-period budgeting app</div>
+      <div class="card-status">Private beta — applications open</div>
+      <p>See exactly what you have, what's still coming, and what's safe to
+        spend, without linking a bank.</p>
+    </a>
+  </section>
+
+  <section>
+    <h2>Contact</h2>
+    <p>Email <a href="mailto:support@fordsoftdigital.com">support@fordsoftdigital.com</a></p>
+  </section>
+
+  <footer>
+    &copy; 2026 Fordsoft Digital LLC
+  </footer>
+
+</div>
+</body>
+</html>
