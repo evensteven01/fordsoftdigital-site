@@ -17,4 +17,5 @@ Planned: privacy policy ([#52](https://github.com/evensteven01/budget-app-mobile
 - Board: [Fordsoft Development](https://github.com/users/evensteven01/projects/5).
 - Branch and open a PR for every change; never push straight to `main`. Merging to `main` redeploys the site.
 - The domain is registered at Squarespace Domains, with DNS pointed at GitHub Pages (see `CNAME`). Leave the Google Workspace email records alone when changing DNS.
-- The budget app's name isn't final. Its working name appears in `budget/index.html` (the title and footer) and is easy to swap when the name is locked ([#47](https://github.com/evensteven01/budget-app-mobile/issues/47)).
+- The budget app's name isn't final ([#47](https://github.com/evensteven01/budget-app-mobile/issues/47)), so the pages call it "a pay-period budgeting app" and never show the working name. When the name is locked, add it in `budget/index.html` (`<title>`, `og:title`, the footer) and on the home page's app card.
+- Every page links `/favicon.svg` and has link-preview (`og:`) tags, so links posted on Reddit, Discord or Facebook show a proper title and description. Keep them in sync when the page's headline changes.
