@@ -9,7 +9,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Fordsoft Digital">
 <meta property="og:title" content="Beta testers wanted: a budgeting app built around your paydays">
-<meta property="og:description" content="See exactly what you have, what's still coming, and what's safe to spend. No bank linking, no categorizing every transaction. Apply in 2 minutes.">
+<meta property="og:description" content="See exactly what you have, what's still coming, and what's safe to spend. No bank linking, no categorizing every transaction. Testers who finish get the full version free.">
 <meta property="og:url" content="https://fordsoftdigital.com/budget/">
 <meta name="twitter:card" content="summary">
 <style>
@@ -211,7 +211,7 @@
   </p>
 
   <a class="cta" href="https://docs.google.com/forms/d/e/1FAIpQLScG8TN4rc36IGdjlhXiet1nt3VXY-jiFLmZ3jbqUH0xAONQyA/viewform" id="apply-link" target="_blank" rel="noopener noreferrer">Apply to Test It Before Launch</a>
-  <div class="cta-note">Takes 2 minutes. Works on iPhone and Android. We'll email you when your invite is ready.</div>
+  <div class="cta-note">Takes 2 minutes. Works on iPhone and Android. Testers who finish get the full version free.</div>
 
   <section>
     <h2>How it works</h2>
@@ -285,6 +285,8 @@
           straight from the Google Play Store on Android.</li>
         <li><strong>Install it like any other app</strong> — updates arrive
           automatically while you test.</li>
+        <li><strong>Finish both check-ins and get the full version free</strong>
+          — our thank-you for testing, whatever you think of the app.</li>
       </ol>
     </div>
   </section>
@@ -325,5 +327,19 @@
   </footer>
 
 </div>
+<script>
+  // Tracking links: fordsoftdigital.com/budget/?src=linkedin pre-fills the
+  // form's "Where did you hear about this?" answer (entry.165490625), so we
+  // can see which posts bring testers. Applicants can still edit the answer.
+  (function () {
+    var src = new URLSearchParams(location.search).get('src');
+    if (!src) return;
+    src = src.replace(/[^A-Za-z0-9 _-]/g, '').slice(0, 40);
+    if (!src) return;
+    var a = document.getElementById('apply-link');
+    a.href += (a.href.indexOf('?') < 0 ? '?' : '&') +
+      'usp=pp_url&entry.165490625=' + encodeURIComponent(src);
+  })();
+</script>
 </body>
 </html>
